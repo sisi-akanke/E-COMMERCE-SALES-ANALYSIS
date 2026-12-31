@@ -29,10 +29,12 @@ After cleaning and transforming the dataset, I then commenced proper analysis of
 ---- Dashboard picture
 
 ## Key Insights
+
 ### KPIS and Metrics
-### Total Sales: $163,303
-### Total Profit: 61,242
-### Profit Margin: 35%
+![]()
+- Total Sales: $163,303
+- Total Profit: 61,242
+- Profit Margin: 35%
   
 ### Product Category by Revenue
 Image
